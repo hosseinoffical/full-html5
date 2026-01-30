@@ -1,0 +1,27 @@
+nav > ul{
+    display: flex;
+}
+nav li{
+    list-style: none;
+    margin-right: 20px;
+    padding: 5px;
+}
+nav li a{
+    text-decoration: none;
+    color: black;
+}
+nav li a:hover{
+    background-color: antiquewhite;
+    padding: 5px;
+    /* margin: 10px; */
+}
+/* Nested dropdown meny */
+nav li .drop{
+    display: none;
+    position: absolute;
+    padding-left: 10px;
+    background-color: lightyellow;
+}
+nav li:hover > .drop{
+    display: block;
+}
